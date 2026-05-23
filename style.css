@@ -1,0 +1,76 @@
+
+
+    
+
+    /* Responsive navbar */
+    @media (max-width: 680px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+      ul.menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+      main {
+        padding: 0 15px;
+      }
+    } */
+
+
+
+    /* Reset and base */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fff;
+    color: #333;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+  }
+ li a {
+    color: #fdf9fa;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  header {
+    background: #b11226;
+    color: white;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  }
+  header nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  header nav h1 {
+    font-weight: 700;
+    font-size: 1.5rem;
+  }
+  header nav ul {
+    list-style: none;
+    display: flex;
+  }
+  header nav ul li {
+    margin-left: 2rem;
+  }
+
+
+
+  
+
+  
+    
